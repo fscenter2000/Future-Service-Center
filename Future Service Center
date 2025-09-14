@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>LifeTie</title>
+  <style>
+    body{font-family:system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial;margin:0;color:#111;background:#f7f7f9}
+    .hero{max-width:960px;margin:4rem auto;padding:2rem;background:#fff;border-radius:12px;box-shadow:0 6px 20px rgba(0,0,0,0.06)}
+    h1{margin:0 0 .2rem}
+    p.lead{color:#444}
+    .grid{display:flex;gap:1rem;flex-wrap:wrap;margin-top:1.5rem}
+    .card{flex:1 1 220px;background:#fafafa;padding:1rem;border-radius:8px;border:1px solid #eee}
+    a.button{display:inline-block;margin-top:1rem;padding:.6rem 1rem;border-radius:8px;text-decoration:none;border:1px solid #2b6cb0;color:#fff;background:#3182ce}
+    footer{max-width:960px;margin:2rem auto;color:#666;font-size:.9rem;text-align:center}
+  </style>
+</head>
+<body>
+  <main class="hero">
+    <h1>LifeTie</h1>
+    <p class="lead">Welcome to LifeTie — a simple place to share your story, services, and contacts.</p>
+    <div class="grid">
+      <div class="card">
+        <h3>About</h3>
+        <p>Short description about LifeTie — what you do and why visitors should care.</p>
+      </div>
+      <div class="card">
+        <h3>Services</h3>
+        <ul>
+          <li>Service A</li>
+          <li>Service B</li>
+          <li>Service C</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Contact</h3>
+        <p>Email: <a href="mailto:you@example.com">you@example.com</a></p>
+        <a class="button" href="#contact">Get in touch</a>
+      </div>
+    </div>
+  </main>
+  <footer>© <span id="year"></span> LifeTie — Made with ♥</footer>
+  <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>
